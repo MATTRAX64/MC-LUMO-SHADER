@@ -1,0 +1,167 @@
+# cle|es|de|it|pt|nl|pl|ru|tr|zh|ja|ko
+@profile|Perfil|Profil|Profilo|Perfil|Profiel|Profil|Профиль|Profil|预设|プリセット|프리셋
+@custom|Personalizado|Eigene|Personalizzato|Personalizado|Aangepast|Własny|Свой|Özel|自定义|カスタム|사용자 설정
+@lang|Idioma: Español (auto)|Sprache: Deutsch (auto)|Lingua: Italiano (auto)|Idioma: Português (auto)|Taal: Nederlands (auto)|Język: polski (auto)|Язык: русский (авто)|Dil: Türkçe (oto)|语言：中文（自动）|言語：日本語（自動）|언어: 한국어 (자동)
+@bloc| bloques| Blöcke| blocchi| blocos| blokken| bloków| блоков| blok| 格| ブロック| 블록
+Potato PC|PC patata|Kartoffel-PC|PC patata|PC batata|Aardappel-pc|PC-ziemniak|ПК-картошка|Patates PC|土豆电脑|激弱PC|감자 PC
+Low-end PC|PC modesto|Schwacher PC|PC modesto|PC fraco|Zwakke pc|Słaby PC|Слабый ПК|Zayıf PC|低配电脑|低性能PC|저사양 PC
+Average PC|PC medio|Mittlerer PC|PC medio|PC médio|Gemiddelde pc|Średni PC|Средний ПК|Orta PC|中配电脑|標準PC|중간 PC
+Good PC|Buen PC|Guter PC|Buon PC|PC bom|Goede pc|Dobry PC|Хороший ПК|İyi PC|高配电脑|高性能PC|좋은 PC
+High-end PC|PC muy potente|High-End-PC|PC potente|PC muito bom|Topklasse pc|Mocny PC|Мощный ПК|Çok iyi PC|顶配电脑|最高性能PC|고사양 PC
+Ray tracing (RTX)|Trazado de rayos (RTX)|Raytracing (RTX)|Ray tracing (RTX)|Ray tracing (RTX)|Raytracing (RTX)|Ray tracing (RTX)|Трассировка лучей (RTX)|Işın izleme (RTX)|光线追踪 (RTX)|レイトレーシング (RTX)|레이 트레이싱 (RTX)
+s.RAPIDE|Ajustes rápidos|Schnelleinstellungen|Impostazioni rapide|Ajustes rápidos|Snelle instellingen|Szybkie ustawienia|Быстрые настройки|Hızlı ayarlar|快速设置|クイック設定|빠른 설정
+s.RT|Luz y raytracing|Licht und Raytracing|Luce e ray tracing|Luz e ray tracing|Licht en raytracing|Światło i ray tracing|Свет и трассировка|Işık ve ışın izleme|光照与光追|光とレイトレ|빛과 레이 트레이싱
+s.REFLETS|Reflejos|Spiegelungen|Riflessi|Reflexos|Reflecties|Odbicia|Отражения|Yansımalar|反射|反射|반사
+s.RELIEF|Relieve y materiales|Relief und Material|Rilievo e materiali|Relevo e materiais|Reliëf en materialen|Relief i materiały|Рельеф и материалы|Kabartma ve malzeme|凹凸与材质|凹凸と素材|입체감과 재질
+s.OMBRES|Sombras|Schatten|Ombre|Sombras|Schaduwen|Cienie|Тени|Gölgeler|阴影|影|그림자
+s.CIEL|Cielo y nubes|Himmel und Wolken|Cielo e nuvole|Céu e nuvens|Lucht en wolken|Niebo i chmury|Небо и облака|Gökyüzü ve bulutlar|天空与云|空と雲|하늘과 구름
+s.EAU|Agua y naturaleza|Wasser und Natur|Acqua e natura|Água e natureza|Water en natuur|Woda i natura|Вода и природа|Su ve doğa|水与自然|水と自然|물과 자연
+s.COULEURS|Colores|Farben|Colori|Cores|Kleuren|Kolory|Цвета|Renkler|色彩|色|색상
+s.VISION|Ver en la oscuridad|Sehen im Dunkeln|Vedere al buio|Ver no escuro|Zien in het donker|Widzenie w ciemności|Видимость в темноте|Karanlıkta görme|夜视与手电|暗視とライト|어둠 속 시야
+s.LAMPE|Linterna|Taschenlampe|Torcia elettrica|Lanterna|Zaklamp|Latarka|Фонарик|El feneri|手电筒|懐中電灯|손전등
+s.AMBIANCE|Terror y VHS|Horror und VHS|Horror e VHS|Terror e VHS|Horror en VHS|Horror i VHS|Хоррор и VHS|Korku ve VHS|恐怖与VHS|ホラーとVHS|공포와 VHS
+s.IMAGE|Imagen y efectos|Bild und Effekte|Immagine ed effetti|Imagem e efeitos|Beeld en effecten|Obraz i efekty|Изображение и эффекты|Görüntü ve efektler|画面与特效|画面と効果|화면과 효과
+s.LANGUES|Idiomas|Sprachen|Lingue|Idiomas|Talen|Języki|Языки|Diller|语言|言語|언어
+s.CREDITS|Créditos|Mitwirkende|Crediti|Créditos|Credits|Autorzy|Авторы|Emeği geçenler|鸣谢|クレジット|제작진
+s.PLUS|Ajustes avanzados|Erweitert|Avanzate|Avançado|Geavanceerd|Zaawansowane|Дополнительно|Gelişmiş|高级设置|詳細設定|고급 설정
+LOOK|Estilo|Stil|Stile|Estilo|Stijl|Styl|Стиль|Stil|画面风格|画風|화면 스타일
+AA_MODE|Suavizado de bordes|Kantenglättung|Antialiasing|Suavização|Anti-aliasing|Wygładzanie|Сглаживание|Kenar yumuşatma|抗锯齿|アンチエイリアス|안티앨리어싱
+SHARPEN|Nitidez|Schärfe|Nitidezza|Nitidez|Scherpte|Ostrość|Резкость|Keskinlik|锐化|シャープネス|선명도
+SHADOW_QUALITY|Sombras|Schatten|Ombre|Sombras|Schaduwen|Cienie|Тени|Gölgeler|阴影|影|그림자
+shadowMapResolution|Resolución de sombras|Schattenauflösung|Risoluzione ombre|Resolução das sombras|Schaduwresolutie|Rozdzielczość cieni|Разрешение теней|Gölge çözünürlüğü|阴影分辨率|影の解像度|그림자 해상도
+shadowDistance|Distancia de sombras|Schattendistanz|Distanza ombre|Distância das sombras|Schaduwafstand|Zasięg cieni|Дальность теней|Gölge mesafesi|阴影距离|影の距離|그림자 거리
+sunPathRotation|Ángulo del sol|Sonnenwinkel|Angolo del sole|Ângulo do sol|Zonnehoek|Kąt słońca|Угол солнца|Güneş açısı|太阳角度|太陽の角度|태양 각도
+SHADOW_SOFT|Suavidad de sombras|Weichheit der Schatten|Morbidezza ombre|Suavidade das sombras|Zachtheid schaduw|Miękkość cieni|Мягкость теней|Gölge yumuşaklığı|阴影柔和度|影の柔らかさ|그림자 부드러움
+SHADOW_DARK|Fuerza de las sombras|Schattenstärke|Forza delle ombre|Força das sombras|Schaduwsterkte|Siła cieni|Сила теней|Gölge gücü|阴影强度|影の濃さ|그림자 세기
+SHADOW_COLORED|Sombras de color|Farbige Schatten|Ombre colorate|Sombras coloridas|Gekleurde schaduwen|Kolorowe cienie|Цветные тени|Renkli gölgeler|彩色阴影|色付きの影|색 그림자
+SHADOW_ENTITIES|Sombras de criaturas|Schatten von Mobs|Ombre di giocatori e mob|Sombras de mobs|Schaduw van mobs|Cienie graczy i mobów|Тени игроков и мобов|Oyuncu ve yaratık gölgeleri|玩家与生物阴影|プレイヤーとモブの影|플레이어·몹 그림자
+CONTACT_SHADOWS|Sombras de contacto|Kontaktschatten|Ombre di contatto|Sombras de contato|Contactschaduwen|Cienie kontaktowe|Контактные тени|Temas gölgeleri|接触阴影|接触影|접촉 그림자
+TORCH_SHADOWS|Sombras de antorcha|Fackelschatten (RT)|Ombre delle torce (RT)|Sombras de tochas (RT)|Fakkelschaduwen (RT)|Cienie pochodni (RT)|Тени от факелов (RT)|Meşale gölgeleri (RT)|火把光追阴影|松明の影 (RT)|횃불 그림자 (RT)
+AO_MODE|Sombras en esquinas|Schatten in Ecken|Ombre negli angoli|Sombras nos cantos|Schaduw in hoeken|Cienie w rogach|Тени в углах|Köşe gölgeleri|角落阴影 (AO)|隅の影 (AO)|모서리 그림자 (AO)
+LIGHT_MODE|Luz de los bloques|Blocklicht|Luce dei blocchi|Luz dos blocos|Bloklicht|Światło bloków|Свет блоков|Blok ışığı|方块光照|ブロックの光|블록 조명
+GI_POWER|Fuerza de la luz rebotada|Stärke des indirekten Lichts|Forza della luce riflessa|Força da luz indireta|Sterkte indirect licht|Siła światła odbitego|Сила отражённого света|Seken ışık gücü|反弹光强度|間接光の強さ|간접광 세기
+GI_RES|Precisión de los rayos|Strahlenauflösung|Precisione dei raggi|Precisão dos raios|Precisie van stralen|Jakość promieni|Точность лучей|Işın hassasiyeti|光线精度|レイの精度|광선 정밀도
+GI_RAYS|Rayos por píxel|Strahlen pro Pixel|Raggi per pixel|Raios por pixel|Stralen per pixel|Promienie na piksel|Лучей на пиксель|Piksel başına ışın|每像素光线数|ピクセル毎のレイ数|픽셀당 광선 수
+GI_DIST|Longitud de los rayos|Strahlenlänge|Lunghezza dei raggi|Comprimento dos raios|Straallengte|Długość promieni|Длина лучей|Işın uzunluğu|光线长度|レイの長さ|광선 길이
+GI_DENOISE|Reducir el grano|Rauschfilter|Riduzione del rumore|Redução de ruído|Ruisfilter|Odszumianie|Шумоподавление|Gürültü azaltma|降噪|ノイズ除去|노이즈 제거
+VOXEL_SIZE|Alcance de rayos|Raytracing-Reichweite|Portata del ray tracing|Alcance do ray tracing|Bereik raytracing|Zasięg ray tracingu|Дальность лучей|Işın izleme menzili|光追范围|レイトレの範囲|레이 트레이싱 범위
+SUN_POWER|Fuerza del sol|Sonnenstärke|Forza del sole|Força do sol|Zonsterkte|Siła słońca|Яркость солнца|Güneş gücü|阳光强度|太陽の強さ|햇빛 세기
+BLOCKLIGHT_POWER|Antorchas y lámparas|Fackeln und Lampen|Forza di torce e lampade|Tochas e lâmpadas|Sterkte fakkels en lampen|Siła pochodni i lamp|Яркость факелов и ламп|Meşale ve lamba gücü|火把与灯强度|松明とランプの強さ|횃불·램프 세기
+NIGHT_LIGHT|Brillo de la noche|Nachthelligkeit|Luminosità notturna|Brilho da noite|Nachthelderheid|Jasność nocy|Яркость ночи|Gece parlaklığı|夜晚亮度|夜の明るさ|밤 밝기
+EMISSIVE_POWER|Brillo de bloques luminosos|Leuchtkraft der Lichtblöcke|Brillantezza blocchi luminosi|Brilho dos blocos luminosos|Gloed van lichtblokken|Blask świecących bloków|Сияние светящихся блоков|Işıklı blok parlaklığı|发光方块亮度|発光ブロックの輝き|발광 블록 밝기
+REFLECT|Reflejos|Spiegelungen|Riflessi|Reflexos|Reflecties|Odbicia|Отражения|Yansımalar|反射|反射|반사
+REFLECT_POWER|Fuerza de los reflejos|Stärke der Spiegelungen|Forza dei riflessi|Força dos reflexos|Sterkte reflecties|Siła odbić|Сила отражений|Yansıma gücü|反射强度|反射の強さ|반사 세기
+REFLECT_BOUNCES|Reflejos en cadena|Spiegel im Spiegel|Riflessi a catena|Reflexos em cadeia|Spiegel in spiegel|Odbicia w odbiciach|Отражения в отражениях|Zincirleme yansıma|多次反射|合わせ鏡の回数|연쇄 반사
+PLAYER_REFLECT|Tu jugador en los reflejos|Du in Spiegelungen|Il tuo giocatore nei riflessi|Teu jogador nos reflexos|Jezelf in reflecties|Twoja postać w odbiciach|Ваш игрок в отражениях|Yansımada oyuncun|反射中显示自己|反射に自分を映す|반사에 내 모습
+SHAPE_REFLECT|Antorchas y plantas|Fackeln und Pflanzen|Torce e piante|Tochas e plantas|Fakkels en planten|Pochodnie i rośliny|Факелы и растения|Meşaleler ve bitkiler|反射火把与植物|反射に松明と植物|반사에 횃불·식물
+REFLECT_DIST|Distancia máxima|Spiegelungsdistanz|Distanza dei riflessi|Distância dos reflexos|Reflectieafstand|Zasięg odbić|Дальность отражений|Yansıma mesafesi|反射距离|反射の距離|반사 거리
+REFLECT_STEPS|Precisión de los reflejos|Genauigkeit|Precisione dei riflessi|Precisão dos reflexos|Precisie reflecties|Dokładność odbić|Точность отражений|Yansıma kalitesi|反射精度|反射の精度|반사 정밀도
+REFLECT_ROUGH|Reflejos borrosos|Unscharf auf Mattem|Riflessi sfocati sull'opaco|Reflexos borrados|Wazig op matte blokken|Rozmyte na matowym|Размытие на матовом|Mat yüzeyde bulanık|粗糙表面模糊反射|粗い面のぼかし反射|거친 면 흐린 반사
+SMOOTH_BOOST|Brillo de los bloques|Glanz der Blöcke|Lucentezza dei blocchi|Brilho dos blocos|Glans van blokken|Połysk bloków|Глянец блоков|Blok parlaklığı|方块光滑度|ブロックの艶|블록 광택
+RAIN_PUDDLES|Charcos con lluvia|Pfützen bei Regen|Pozzanghere con la pioggia|Poças na chuva|Plassen bij regen|Kałuże w deszczu|Лужи в дождь|Yağmur birikintileri|雨天水洼|雨の水たまり|비 웅덩이
+PBR_MODE|Materiales|Materialien|Materiali|Materiais|Materialen|Materiały|Материалы|Malzemeler|材质|素材|재질
+GEN_NORMALS|Relieve automático|Automatisches Relief|Rilievo automatico|Relevo automático|Automatisch reliëf|Automatyczny relief|Автоматический рельеф|Otomatik kabartma|自动凹凸|自動の凹凸|자동 입체감
+PACK_NORMALS|Normal maps del pack|Normal Maps des Packs|Normal map del pacchetto|Normal maps do pacote|Normal maps van het pack|Normal mapy z paczki|Карты нормалей пака|Paketin normal haritaları|材质包法线贴图|パックの法線マップ|팩의 노멀 맵
+NORMAL_STRENGTH|Fuerza del relieve|Reliefstärke|Forza del rilievo|Força do relevo|Reliëfsterkte|Siła reliefu|Сила рельефа|Kabartma gücü|凹凸强度|凹凸の強さ|입체감 세기
+POM|Profundidad real (parallax)|Echte Tiefe (Parallax)|Profondità reale (parallax)|Profundidade real|Echte diepte (parallax)|Prawdziwa głębia (parallax)|Глубина (parallax)|Gerçek derinlik (parallax)|真实深度（视差）|本物の奥行き（視差）|실제 깊이 (시차)
+POM_AUTO|Height maps automáticas|Automatische Height Maps|Height map automatiche|Height maps automáticas|Automatische height maps|Automatyczna głębia|Автокарты высот|Otomatik yükseklik haritası|自动高度贴图|自動ハイトマップ|자동 높이 맵
+POM_DEPTH|Profundidad|Tiefe|Profondità|Profundidade|Diepte|Głębokość|Глубина|Derinlik|深度|深さ|깊이
+POM_STEPS|Precisión de la profundidad|Genauigkeit der Tiefe|Precisione della profondità|Precisão da profundidade|Precisie diepte|Dokładność głębi|Точность глубины|Derinlik kalitesi|深度精度|奥行きの精度|깊이 정밀도
+PACK_SPECULAR|Specular maps del pack|Specular Maps des Packs|Specular map del pacchetto|Specular maps do pacote|Specular maps van het pack|Specular mapy z paczki|Карты бликов пака|Paketin parlaklık haritaları|材质包高光贴图|パックの光沢マップ|팩의 스페큘러 맵
+ORE_GLOW|Minerales brillantes|Leuchtende Erze|Minerali luminosi|Minérios brilhantes|Gloeiende ertsen|Świecące rudy|Светящиеся руды|Parlayan cevherler|矿石发光|光る鉱石|빛나는 광석
+CLOUD_MODE|Nubes|Wolken|Nuvole|Nuvens|Wolken|Chmury|Облака|Bulutlar|云|雲|구름
+CLOUD_HEIGHT|Altura de las nubes|Wolkenhöhe|Altezza delle nuvole|Altura das nuvens|Wolkenhoogte|Wysokość chmur|Высота облаков|Bulut yüksekliği|云的高度|雲の高さ|구름 높이
+VL_MODE|Rayos de luz|Lichtstrahlen|Raggi di luce|Raios de luz|Lichtstralen|Promienie światła|Лучи света|Işık huzmeleri|体积光|光の筋|빛줄기
+VL_POWER|Fuerza de los rayos|Stärke der Strahlen|Forza dei raggi|Força dos raios|Sterkte van stralen|Siła promieni|Сила лучей|Huzme gücü|体积光强度|光の筋の強さ|빛줄기 세기
+FOG_POWER|Niebla|Nebel|Nebbia|Névoa|Mist|Mgła|Туман|Sis|雾|霧|안개
+STARS|Estrellas|Sterne|Stelle|Estrelas|Sterren|Gwiazdy|Звёзды|Yıldızlar|星星|星|별
+WATER_WAVES|Olas|Wellen|Onde|Ondas|Golven|Fale|Волны|Dalgalar|波浪|波|파도
+WATER_CLARITY|Claridad del agua|Klarheit des Wassers|Limpidezza dell'acqua|Clareza da água|Helderheid water|Przejrzystość wody|Прозрачность воды|Su berraklığı|水的清澈度|水の透明度|물 투명도
+WAVING_PLANTS|Plantas que se mueven|Wehende Pflanzen|Piante che ondeggiano|Plantas que balançam|Wuivende planten|Falujące rośliny|Качающиеся растения|Sallanan bitkiler|植物摇摆|揺れる植物|흔들리는 식물
+FILTER|Filtro|Filter|Filtro|Filtro|Filter|Filtr|Фильтр|Filtre|滤镜|フィルター|필터
+EXPOSURE|Brillo general|Gesamthelligkeit|Luminosità generale|Brilho geral|Helderheid|Jasność ogólna|Общая яркость|Genel parlaklık|整体亮度|全体の明るさ|전체 밝기
+CONTRAST|Contraste|Kontrast|Contrasto|Contraste|Contrast|Kontrast|Контраст|Kontrast|对比度|コントラスト|대비
+SATURATION|Color|Sättigung|Saturazione|Saturação|Verzadiging|Nasycenie|Насыщенность|Doygunluk|饱和度|彩度|채도
+VIBRANCE|Colores vivos|Lebendige Farben|Colori vivaci|Cores vivas|Levendige kleuren|Żywe kolory|Живые цвета|Canlı renkler|鲜艳度|鮮やかさ|생동감
+WARMTH|Frío / cálido|Kalt / warm|Freddo / caldo|Frio / quente|Koud / warm|Zimne / ciepłe|Холод / тепло|Soğuk / sıcak|冷 / 暖|寒色 / 暖色|차가움 / 따뜻함
+GAMMA_ADJ|Gamma|Gamma|Gamma|Gama|Gamma|Gamma|Гамма|Gama|伽马|ガンマ|감마
+BLACK_LEVEL|Nivel de negros|Schwarzwert|Livello dei neri|Nível de preto|Zwartniveau|Poziom czerni|Уровень чёрного|Siyah seviyesi|黑色等级|黒レベル|검은색 수준
+HIGHLIGHTS|Zonas claras|Helle Bereiche|Zone chiare|Áreas claras|Lichte delen|Jasne obszary|Светлые участки|Parlak bölgeler|高光|ハイライト|밝은 영역
+HUE|Cambio de tono|Farbton|Tonalità|Matiz|Kleurtoon|Odcień|Оттенок|Renk tonu|色相|色相|색조
+TINT_R|Rojo|Rot|Rosso|Vermelho|Rood|Czerwony|Красный|Kırmızı|红|赤|빨강
+TINT_G|Verde|Grün|Verde|Verde|Groen|Zielony|Зелёный|Yeşil|绿|緑|초록
+TINT_B|Azul|Blau|Blu|Azul|Blauw|Niebieski|Синий|Mavi|蓝|青|파랑
+FULLBRIGHT|Full bright|Full Bright|Full bright|Full bright|Full bright|Pełna jasność|Полная яркость|Tam parlaklık|全亮|フルブライト|풀 브라이트
+MIN_LIGHT|Luz mínima|Mindestlicht|Luce minima|Luz mínima|Minimumlicht|Minimalne światło|Минимальный свет|En az ışık|最低亮度|最低の明るさ|최소 밝기
+HAND_LIGHT|Antorcha en la mano|Fackel in der Hand|Torcia in mano|Tocha na mão|Fakkel in de hand|Pochodnia w ręku|Факел в руке|Eldeki meşale|手持光源|手持ちの明かり|손에 든 횃불
+FLASHLIGHT|Linterna|Taschenlampe|Torcia elettrica|Lanterna|Zaklamp|Latarka|Фонарик|El feneri|手电筒|懐中電灯|손전등
+FLASH_ANGLE|Ancho del haz|Strahlbreite|Larghezza del fascio|Largura do feixe|Bundelbreedte|Szerokość wiązki|Ширина луча|Işık genişliği|光束宽度|光の幅|빛 너비
+FLASH_RANGE|Alcance del haz|Strahlreichweite|Portata del fascio|Alcance do feixe|Bundelbereik|Zasięg wiązki|Дальность луча|Işık menzili|光束距离|光の届く距離|빛 거리
+FLASH_POWER|Fuerza del haz|Strahlstärke|Forza del fascio|Força do feixe|Bundelsterkte|Siła wiązki|Сила луча|Işık gücü|光束强度|光の強さ|빛 세기
+FLASH_COLOR|Color del haz|Strahlfarbe|Colore fascio|Cor do feixe|Bundelkleur|Kolor wiązki|Цвет луча|Işık rengi|光束颜色|光の色|빛 색상
+LIGHT_LEVELS|Zonas de monstruos|Wo Monster spawnen|Dove appaiono i mostri|Onde surgem os monstros|Waar monsters spawnen|Gdzie pojawiają się potwory|Где появляются монстры|Canavar doğma yerleri|显示刷怪位置|敵が湧く場所|몬스터 생성 위치
+OUTLINE|Contornos|Blockumrisse|Contorni dei blocchi|Contorno dos blocos|Blokomtrek|Kontury bloków|Контуры блоков|Blok çizgileri|方块描边|ブロックの輪郭|블록 윤곽선
+HORROR|Modo terror|Horrormodus|Modalità horror|Modo terror|Horrormodus|Tryb horroru|Режим хоррора|Korku modu|恐怖模式|ホラーモード|공포 모드
+HORROR_DARK|Oscuridad|Dunkelheit|Oscurità|Escuridão|Duisternis|Ciemność|Темнота|Karanlık|黑暗程度|暗さ|어두움
+HORROR_FOG|Niebla de terror|Horrornebel|Nebbia horror|Névoa de terror|Horrormist|Mgła horroru|Туман хоррора|Korku sisi|恐怖迷雾|ホラーの霧|공포 안개
+HORROR_FLICKER|Luces que parpadean|Flackernde Lichter|Luci tremolanti|Luzes piscando|Flikkerende lichten|Migoczące światła|Мерцающий свет|Titreyen ışıklar|灯光闪烁|ちらつく明かり|깜빡이는 불빛
+VHS|Cámara antigua (VHS)|Alte Kamera (VHS)|Vecchia videocamera (VHS)|Câmera antiga (VHS)|Oude camera (VHS)|Stara kamera (VHS)|Старая камера (VHS)|Eski kamera (VHS)|老式摄像机 (VHS)|古いカメラ (VHS)|옛날 카메라 (VHS)
+VHS_POWER|Fuerza del VHS|VHS-Stärke|Forza VHS|Força do VHS|VHS-sterkte|Siła VHS|Сила VHS|VHS gücü|VHS强度|VHSの強さ|VHS 세기
+BLOOM|Halo luminoso|Leuchthof|Alone luminoso|Brilho difuso|Gloed|Poświata|Свечение|Işık halesi|泛光|光のにじみ|블룸
+DOF|Desenfoque de fondo|Hintergrundunschärfe|Sfocatura dello sfondo|Desfoque de fundo|Achtergrondvervaging|Rozmycie tła|Размытие фона|Arka plan bulanıklığı|景深|背景ぼかし|배경 흐림
+MOTION_BLUR|Desenfoque de movimiento|Bewegungsunschärfe|Sfocatura di movimento|Desfoque de movimento|Bewegingsonscherpte|Rozmycie ruchu|Размытие в движении|Hareket bulanıklığı|动态模糊|動きのぼかし|모션 블러
+VIGNETTE|Bordes oscuros|Dunkle Ränder|Bordi scuri|Bordas escuras|Donkere randen|Ciemne krawędzie|Тёмные края|Koyu kenarlar|暗角|周辺減光|비네트
+GRAIN|Grano|Körnung|Grana|Granulado|Korrel|Ziarno|Зернистость|Gren|胶片颗粒|粒子感|필름 그레인
+CHROMA|Aberración cromática|Chromatische Aberration|Aberrazione cromatica|Aberração cromática|Chromatische aberratie|Aberracja chromatyczna|Хроматическая аберрация|Renk sapması|色差|色収差|색수차
+INFO_RT|Raytracing: disponible en...|Raytracing: verfügbar mit...|Ray tracing: disponibile su...|Ray tracing: disponível em...|Raytracing: beschikbaar op...|Ray tracing: dostępny na...|Трассировка: доступна на...|Işın izleme: şunlarda var...|光追：适用于...|レイトレ：対応環境...|레이 트레이싱: 지원 환경...
+Off|No|Aus|No|Não|Uit|Wył.|Выкл.|Kapalı|关|オフ|끔
+None|Ninguno|Keiner|Nessuno|Nenhum|Geen|Brak|Нет|Yok|无|なし|없음
+Simple|Simples|Einfach|Semplici|Simples|Simpel|Proste|Простые|Basit|简单|シンプル|단순
+Soft|Suave|Weich|Morbido|Suave|Zacht|Miękkie|Мягкие|Yumuşak|柔和|柔らかい|부드러움
+Realistic|Realista|Realistisch|Realistico|Realista|Realistisch|Realistyczne|Реалистичные|Gerçekçi|真实|リアル|사실적
+Realistic +|Realista +|Realistisch +|Realistico +|Realista +|Realistisch +|Realistyczne +|Реалистичные +|Gerçekçi +|真实 +|リアル +|사실적 +
+Classic|Clásica|Klassisch|Classica|Clássica|Klassiek|Klasyczne|Обычный|Klasik|经典|クラシック|기본
+Colored|De colores|Farbig|Colorata|Colorida|Gekleurd|Kolorowe|Цветной|Renkli|彩色|カラー|컬러
+Ray traced|Raytracing|Raytracing|Ray tracing|Ray tracing|Raytracing|Ray tracing|Трассировка|Işın izleme|光追|レイトレ|레이 트레이싱
+Sky only|Solo el cielo|Nur Himmel|Solo il cielo|Só o céu|Alleen lucht|Tylko niebo|Только небо|Yalnız gökyüzü|仅天空|空のみ|하늘만
+Screen space|Pantalla|Bildschirm|Schermo|Tela|Scherm|Ekran|Экран|Ekran|屏幕空间|画面内|화면
+Full|Completa|Voll|Piena|Completa|Volledig|Pełna|Полная|Tam|完整|フル|전체
+Half|Mitad|Halb|Metà|Metade|Half|Połowa|Половина|Yarım|一半|半分|절반
+Third|Un tercio|Drittel|Un terzo|Um terço|Derde|Jedna trzecia|Треть|Üçte bir|三分之一|3分の1|3분의 1
+Low|Bajo|Niedrig|Basso|Baixo|Laag|Niski|Низкий|Düşük|低|弱|약함
+Medium|Medio|Mittel|Medio|Médio|Middel|Średni|Средний|Orta|中|中|보통
+Strong|Fuerte|Stark|Forte|Forte|Sterk|Mocny|Сильный|Güçlü|强|強|강함
+Fast|Rápido|Schnell|Veloce|Rápido|Snel|Szybkie|Быстрые|Hızlı|快速|高速|빠름
+Good|Bonito|Schön|Bello|Bonito|Mooi|Ładne|Красивые|Güzel|精美|きれい|고품질
+Flat|Planas|Flach|Piatte|Planas|Plat|Płaskie|Плоские|Düz|平面|平面|평면
+3D blocks|Bloques 3D|3D-Blöcke|Blocchi 3D|Blocos 3D|3D-blokken|Bloki 3D|3D-блоки|3B bloklar|3D方块|3Dブロック|3D 블록
+Reimagined style|Estilo Reimagined|Reimagined-Stil|Stile Reimagined|Estilo Reimagined|Reimagined-stijl|Styl Reimagined|Стиль Reimagined|Reimagined tarzı|Reimagined 风格|Reimagined風|Reimagined 스타일
+With a held light|Con luz en la mano|Mit Licht in der Hand|Con luce in mano|Com luz na mão|Met licht in de hand|Ze światłem w ręku|Со светом в руке|Elde ışık varken|手持光源时|明かりを持つ時|조명을 들 때
+Always|Siempre|Immer|Sempre|Sempre|Altijd|Zawsze|Всегда|Her zaman|始终|常に|항상
+Black (comic)|Negro (cómic)|Schwarz (Comic)|Neri (fumetto)|Preto (HQ)|Zwart (strip)|Czarne (komiks)|Чёрные (комикс)|Siyah (çizgi roman)|黑色（漫画）|黒（漫画風）|검정 (만화)
+Bright|Claros|Hell|Chiari|Claros|Licht|Jasne|Светлые|Açık renk|亮色|明るい|밝게
+White|Blanco|Weiß|Bianco|Branco|Wit|Biały|Белый|Beyaz|白|白|하양
+Old bulb|Bombilla antigua|Alte Glühbirne|Vecchia lampadina|Lâmpada antiga|Oude gloeilamp|Stara żarówka|Старая лампочка|Eski ampul|旧灯泡|古い電球|옛날 전구
+Cold blue|Azul frío|Kaltes Blau|Blu freddo|Azul frio|Koud blauw|Zimny niebieski|Холодный синий|Soğuk mavi|冷蓝|冷たい青|차가운 파랑
+Red|Rojo|Rot|Rosso|Vermelho|Rood|Czerwony|Красный|Kırmızı|红|赤|빨강
+Night vision|Visión nocturna|Nachtsicht|Visione notturna|Visão noturna|Nachtzicht|Noktowizor|Ночное видение|Gece görüşü|夜视|暗視|야간 투시
+Short|Cortas|Kurz|Corte|Curtas|Kort|Krótkie|Короткие|Kısa|短|短い|짧게
+Long|Largas|Lang|Lunghe|Longas|Lang|Długie|Длинные|Uzun|长|長い|길게
+Light|Ligeras|Leicht|Leggere|Leves|Licht|Lekkie|Лёгкие|Hafif|轻度|軽め|가볍게
+Normal|Normales|Normal|Normali|Normais|Normaal|Normalne|Обычные|Normal|普通|普通|보통
+Precise|Precisas|Präzise|Precise|Precisas|Precies|Dokładne|Точные|Hassas|精确|精密|정밀
+Black and white|Blanco y negro|Schwarz-Weiß|Bianco e nero|Preto e branco|Zwart-wit|Czarno-biały|Чёрно-белый|Siyah beyaz|黑白|白黒|흑백
+Sepia|Sepia|Sepia|Seppia|Sépia|Sepia|Sepia|Сепия|Sepya|复古棕|セピア|세피아
+Very colorful|Muy colorido|Sehr bunt|Molto colorato|Muito colorido|Heel kleurrijk|Bardzo kolorowy|Очень яркий|Çok renkli|非常鲜艳|とてもカラフル|매우 화려함
+Pastel|Pastel|Pastell|Pastello|Pastel|Pastel|Pastelowy|Пастель|Pastel|柔彩|パステル|파스텔
+Neon|Neón|Neon|Neon|Neon|Neon|Neon|Неон|Neon|霓虹|ネオン|네온
+Comic|Cómic|Comic|Fumetto|Quadrinhos|Stripboek|Komiks|Комикс|Çizgi roman|漫画|漫画|만화
+Auto + pack|Auto + pack|Auto + Pack|Auto + pacchetto|Auto + pacote|Auto + pack|Auto + paczka|Авто + пак|Oto + paket|自动 + 材质包|自動 + パック|자동 + 팩
+Pack only|Solo el pack|Nur Pack|Solo pacchetto|Só o pacote|Alleen pack|Tylko paczka|Только пак|Yalnız paket|仅材质包|パックのみ|팩만
+Cinema|Cine|Kino|Cinema|Cinema|Film|Kino|Кино|Sinema|电影|映画|영화
+FXAA (light)|FXAA (ligero)|FXAA (leicht)|FXAA (leggero)|FXAA (leve)|FXAA (licht)|FXAA (lekkie)|FXAA (лёгкое)|FXAA (hafif)|FXAA（轻量）|FXAA（軽い）|FXAA (가벼움)
+TAA (clean)|TAA (limpio)|TAA (sauber)|TAA (pulito)|TAA (limpo)|TAA (schoon)|TAA (czyste)|TAA (чистое)|TAA (temiz)|TAA（干净）|TAA（きれい）|TAA (깔끔함)
+SHADOW_PIXEL|Sombras cúbicas|Würfelschatten|Ombre cubiche|Sombras cúbicas|Blokkige schaduwen|Kanciaste cienie|Кубические тени|Küp gölgeler|方块阴影|ブロック状の影|네모난 그림자
+LAMP_FADE|Fundido de lámparas|Sanfte Lampen|Dissolvenza lampade|Transição das luzes|Vloeiende lampen|Płynne lampy|Плавные лампы|Lamba geçişi|灯光渐变|ランプのフェード|조명 페이드
+Pixels|Píxeles|Pixel|Pixel|Pixels|Pixels|Piksele|Пиксели|Piksel|像素|ピクセル|픽셀
+Large cubes|Cubos grandes|Große Würfel|Cubi grandi|Cubos grandes|Grote blokken|Duże kostki|Большие кубы|Büyük küpler|大方块|大きなキューブ|큰 큐브

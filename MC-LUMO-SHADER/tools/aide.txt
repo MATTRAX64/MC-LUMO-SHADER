@@ -1,0 +1,116 @@
+# cle|couleur+icone|aide anglaise|aide francaise (vide = garder celle de menus.py)
+LOOK|d✦|Overall color style. Minecraft RTX = punchy and bright, Reimagined = soft, Vanilla = game colors, Cinema = film tones.|
+AA_MODE|b◩|Smooths jagged edges. FXAA = very light. TAA = cleanest, recommended with ray tracing because it also removes grain.|
+SHARPEN|f◈|Makes the image crisper. Useful with TAA.|
+SHADOW_QUALITY|8◐|Sun and moon shadows. Realistic = blurrier when the object is far from the ground.|
+shadowMapResolution|8▦|Higher = sharper shadows, but heavier.|
+shadowDistance|8↔|How far from you shadows are drawn.|
+sunPathRotation|e☼|Tilts the path of the sun.|
+PLAYER_REFLECT|a☺|Shows your character with its skin in iron, water and glass. Needs ray-traced reflections.|
+SHAPE_REFLECT|6✿|Even when they are behind you. Needs ray-traced reflections.|
+SHADOW_SOFT|7◍|Low = sharp edges, high = blurry edges.|
+SHADOW_DARK|8●|Darkens shaded areas. With ray-traced lighting, use Bounce strength instead.|
+CONTACT_SHADOWS|8▂|Small precise shadows at the base of objects, even far away.|
+SHADOW_COLORED|d◑|Stained glass and water tint the light.|
+SHADOW_ENTITIES|8☺|Also needed to see yourself in reflections.|Aussi nécessaire pour te voir dans les reflets.
+TORCH_SHADOWS|6♨|Every torch or lamp casts real shadows. Works when Block lighting is set to Ray traced.|
+VIBRANCE|d❖|Boosts dull colors without oversaturating the rest.|
+GAMMA_ADJ|7◒|Brightens or darkens mid-tones.|
+BLACK_LEVEL|8■|High = washed-out blacks, low = deep blacks.|
+HIGHLIGHTS|f□|Brightens or darkens the brightest areas.|Éclaircit ou assombrit les zones les plus claires.
+TINT_R|c■|100 = normal.|100 = normal.
+TINT_G|a■|100 = normal.|100 = normal.
+TINT_B|9■|100 = normal.|100 = normal.
+HUE|d↻|Rotates every color. 0 = normal.|Fait tourner toutes les couleurs. 0 = normal.
+FILTER|d▤|Puts a filter over the whole image.|Met un filtre sur toute l'image.
+LIGHT_MODE|6☀|Colored = each block lights with its own color. Ray traced = rays bounce between blocks like Minecraft RTX. Very heavy, recent GPU recommended.|
+REFLECT|b◫|Sky only = light. Screen = reflects what is visible. Ray traced = also reflects blocks outside the screen.|
+VOXEL_SIZE|b⬚|Size in blocks of the area around you where colored light and ray tracing work.|
+GI_RES|b▩|Full = one ray per pixel, very heavy.|
+GI_RAYS|b✳|More = less grain, but heavier.|
+GI_DIST|b→|In blocks.|
+GI_POWER|6↺|Light that bounces from one block to another.|Lumière qui rebondit d'un bloc à l'autre.
+GI_DENOISE|b◌|Cleans ray tracing grain.|
+AO_MODE|8◣|Ambient occlusion: darkens corners.|Assombrit les coins et le pied des objets (occlusion ambiante).
+SUN_POWER|e☀|Direct sunlight strength.|Puissance de la lumière directe du soleil.
+BLOCKLIGHT_POWER|6♨|Light from torches, lamps and lava.|Lumière des torches, lampes et lave.
+NIGHT_LIGHT|9☽|Moonlight and night sky brightness.|Clarté de la lune et du ciel la nuit.
+PBR_MODE|7◆|Auto = the shader guesses metal, polished stone, glass, and uses your pack if it has material data. Pack only = LabPBR textures only.|
+GEN_NORMALS|7▲|Creates normal maps on its own, no special pack needed.|
+PACK_NORMALS|7△|Uses the normal maps of your resource pack if it has some.|
+NORMAL_STRENGTH|7▴|How strong the relief looks.|Relief plus ou moins marqué sur les textures.
+POM|5▼|Carves textures in 3D (parallax). Heavy.|
+POM_AUTO|5▽|Builds depth from the texture when the pack has none.|
+POM_DEPTH|5↕|How deep textures are carved.|Textures plus ou moins creusées.
+POM_STEPS|5▥|Higher = cleaner depth, but heavier.|Plus haut = profondeur plus propre, mais plus lourd.
+PACK_SPECULAR|7◇|Reflections and metal defined by the pack (LabPBR).|
+REFLECT_STEPS|b▧|Higher = more accurate reflections, but heavier.|Plus haut = reflets plus justes, mais plus lourd.
+REFLECT_DIST|b↔|How far blocks are visible in reflections.|Jusqu'où les blocs se voient dans les reflets.
+REFLECT_ROUGH|7≈|Rough surfaces give blurry reflections, like in real life.|
+REFLECT_POWER|b✧|100 % = normal.|100 % = normal.
+REFLECT_BOUNCES|b∞|Two metal walls facing each other reflect one another, darker each time. The calculation stops as soon as it is too dark to see.|Deux murs de métal face à face se reflètent l'un dans l'autre, de plus en plus sombres. Le calcul s'arrête dès que c'est trop sombre pour se voir.
+SMOOTH_BOOST|f✧|Makes blocks more or less shiny.|Rend les blocs plus ou moins brillants.
+RAIN_PUDDLES|9☔|Wet, reflective ground when it rains.|Sol mouillé et brillant quand il pleut.
+EMISSIVE_POWER|e✺|Glow of lamps, lava and redstone.|Éclat des lampes, de la lave et de la redstone.
+ORE_GLOW|b◆|Makes visible ores glow. Check your server rules.|
+CLOUD_MODE|f☁|Reimagined style = rounded 3D clouds. Flat = lightest.|Style Reimagined = nuages arrondis en volume. Plats = le plus léger.
+CLOUD_HEIGHT|f↕|In blocks.|En blocs.
+VL_MODE|e☄|Sun rays and colored glow in the air.|
+VL_POWER|e✹|How visible the rays are.|Rayons plus ou moins visibles.
+FOG_POWER|7▒|0 % = no added fog.|0 % = pas de brouillard ajouté.
+WATER_WAVES|9≈|The surface really rises and falls. 100 % = one pixel up and down.|La surface monte et descend vraiment. 100 % = un pixel de bloc vers le haut et vers le bas.
+WATER_CLARITY|b◎|Higher = you see farther underwater.|Plus haut = on voit plus loin sous l'eau.
+WAVING_PLANTS|a♣|Grass, flowers and leaves move in the wind.|L'herbe, les fleurs et les feuilles bougent avec le vent.
+STARS|f★|Stars at night.|Étoiles la nuit.
+FULLBRIGHT|e✸|Everything is lit to the maximum. Check your server rules.|
+MIN_LIGHT|e◔|Brightens dark places without removing shadows. In %.|
+HAND_LIGHT|6☄|A light held in your hand lights up around you.|
+FLASHLIGHT|e➤|Beam in front of you. With a held light = hold a torch or lantern to turn it on.|
+FLASH_ANGLE|e◁|In degrees.|En degrés.
+FLASH_RANGE|e→|In blocks.|
+FLASH_POWER|e✹|100 % = normal.|100 % = normal.
+FLASH_COLOR|d◉|Color of the flashlight beam.|Couleur de la lumière de la lampe torche.
+LIGHT_LEVELS|c✖|Red cross = light 0, a monster can spawn. Yellow cross = light 7 or less.|
+OUTLINE|f▣|Draws a line around blocks.|Dessine un trait autour des blocs.
+HORROR|4☠|Pitch-black night, fog, dull colors, grain and flickering lights. Combine with the flashlight.|
+HORROR_DARK|8●|Works when Horror mode is on.|Marche quand le mode horreur est activé.
+HORROR_FOG|7▒|Works when Horror mode is on.|Marche quand le mode horreur est activé.
+HORROR_FLICKER|6⚡|Works when Horror mode is on.|Marche quand le mode horreur est activé.
+VHS|5▶|Old video tape look.|Image de vieille cassette vidéo.
+VHS_POWER|5▷|Works when the VHS camera is on.|Marche quand la vieille caméra est activée.
+BLOOM|e❂|Soft glow around bright things.|Lueur douce autour de ce qui brille.
+DOF|b◉|Blurs what you are not looking at.|Rend flou ce que tu ne regardes pas.
+MOTION_BLUR|b➠|Blurs the image when you turn quickly.|Rend l'image floue quand tu tournes vite.
+GRAIN|7▒|Film grain.|Grain de pellicule.
+VIGNETTE|8◙|Darkens the edges of the screen.|Assombrit les bords de l'écran.
+CHROMA|c◐|Slight color shift at the edges of the screen.|Léger décalage des couleurs au bord de l'écran.
+EXPOSURE|e☼|100 % = normal.|100 % = normal.
+SATURATION|d◕|0 % = black and white.|0 % = noir et blanc.
+CONTRAST|f◑|100 % = normal.|100 % = normal.
+WARMTH|6❄|Below 0 = colder, above 0 = warmer.|En dessous de 0 = plus froid, au-dessus = plus chaud.
+s.RAPIDE|e⚡
+s.RT|6☀
+s.RT_PLUS|7⚙
+s.REFLETS|b◫
+s.REFLETS_PLUS|7⚙
+s.RELIEF|7⛰
+s.RELIEF_PLUS|7⚙
+s.OMBRES|8◐
+s.OMBRES_PLUS|7⚙
+s.CIEL|f☁
+s.EAU|9≈
+s.COULEURS|d❖
+s.COULEURS_PLUS|7⚙
+s.IMAGE|b▣
+s.VISION|e➤
+s.LAMPE|7⚙
+s.AMBIANCE|4☠
+s.LANGUES|a⚑
+s.CREDITS|c❤
+INFO_RT|a✔
+p.PATATE|7▁
+p.BAS|a▂
+p.MOYEN|e▃
+p.ELEVE|6▅
+p.ULTRA|c▆
+p.RTX|b█

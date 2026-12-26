@@ -4,7 +4,7 @@
 
 One shader for everything: realistic light, real shadows, moving water and soft 3D clouds, and it still looks like Minecraft.
 
-![Colorful forest under soft 3D clouds](MC-LUMO-SHADERS/images/1-landscape.jpg)
+![Colorful forest under soft 3D clouds](MC-LUMO-SHADER/images/1-landscape.jpg)
 
 ## Features
 
@@ -18,9 +18,9 @@ One shader for everything: realistic light, real shadows, moving water and soft 
 
 | | |
 |---|---|
-| ![Glowstone lighting a room with iron mirrors](MC-LUMO-SHADERS/images/2-ray-tracing.jpg) | ![Copper and bricks with relief in a trial chamber](MC-LUMO-SHADERS/images/3-materials.jpg) |
-| ![End portal and Nether portal side by side](MC-LUMO-SHADERS/images/4-portals.jpg) | ![Lava falls and glowing lava lakes](MC-LUMO-SHADERS/images/5-nether.jpg) |
-| ![Purple sky with stars and a beacon](MC-LUMO-SHADERS/images/6-the-end.jpg) | ![Dark mineshaft with a red glow](MC-LUMO-SHADERS/images/7-horror.jpg) |
+| ![Glowstone lighting a room with iron mirrors](MC-LUMO-SHADER/images/2-ray-tracing.jpg) | ![Copper and bricks with relief in a trial chamber](MC-LUMO-SHADER/images/3-materials.jpg) |
+| ![End portal and Nether portal side by side](MC-LUMO-SHADER/images/4-portals.jpg) | ![Lava falls and glowing lava lakes](MC-LUMO-SHADER/images/5-nether.jpg) |
+| ![Purple sky with stars and a beacon](MC-LUMO-SHADER/images/6-the-end.jpg) | ![Dark mineshaft with a red glow](MC-LUMO-SHADER/images/7-horror.jpg) |
 
 ## Presets
 
